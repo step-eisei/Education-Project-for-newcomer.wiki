@@ -47,7 +47,8 @@ Welcome to the Education-Project-for-newcomer wiki!
 
   ### 5.パラシュート大会
 制約　300g
-目標　5m/s以下
+目標　5m/s~10m/s 　7m/sなら風に流されずに済む
+      
 コンベックス構造を利用
 
   Coming Soon...
