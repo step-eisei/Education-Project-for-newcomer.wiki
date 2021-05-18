@@ -81,22 +81,22 @@ void loop{
 - これはすべて新メンバーがやる
 ## コード1
 ``` cpp
-int LED = 3;
+int RED = 3;
 int YELLOW = 5;
 int GREEEN = 9;
 int BLUE = 12;
 
 void setup() {
-  pinMode(LED, OUTPUT);
+  pinMode(RED, OUTPUT);
   pinMode(YELLOW, OUTPUT);
   pinMode(GREEEN, OUTPUT);
   pinMode(BLUE, OUTPUT);
 }
 
 void loop() {
-  digitalWrite(LED, HIGH);
+  digitalWrite(RED, HIGH);
   delay(500);
-  digitalWrite(LED, LOW);
+  digitalWrite(RED, LOW);
   delay(500);
   digitalWrite(YELLOW, HIGH);
   delay(500);
@@ -142,7 +142,8 @@ void loop{
 }
 ```
 ## コードの簡単な解説
-- analogWriteの第二引数(0~255)で電圧を256段階に指定できる
+### analogWrite(ピン番号，数字[0~255]);
+- 第二引数(0~255)で電圧を256段階に指定できる
 ## 疑問1
 - Arduinoのピンからは0Vか3.3Vの電圧しか出せない
 - なのになぜその中間の明るさを実現できるのか？
@@ -158,9 +159,9 @@ void loop{
 - なぜ0から255というキリの悪い数字なのか？
 ### ヒント
 - 256段階の「256」という数字にピンとこないか？
-- そもそも人間の「キリがいい」とは何か？10の倍数？なぜ10の倍数？だれかが決めたから？計算機の場合は？
+- そもそも人間の「キリがいい」とは何か？ 10の倍数？ なぜ10の倍数？ だれかが決めたから？ 計算機の場合は？
 ### 答え
 - 256 = 2^8
 - 8ビット
 - コンピュータは2^nをキリがいいと捉える　2進数で表現されているから
-- 今後であう数字が2^nにかどうか，気にすると良い
+- 今後出会う数字が2^nにかどうか，気にすると良い
