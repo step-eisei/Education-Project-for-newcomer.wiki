@@ -46,6 +46,10 @@ Welcome to the Education-Project-for-newcomer wiki!
     - エキストラサクセス: トランジスタ、フォトトランジスタ、ギアボックスの仕組みの理解
 
   ### 5.パラシュート大会
+制約　300g
+目標　5m/s以下
+コンベックス構造を利用
+
   Coming Soon...
   
 ### 新入生教育
