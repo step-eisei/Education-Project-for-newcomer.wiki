@@ -70,6 +70,6 @@ else:
 ```
 elifを使えば段階的な場合分けが可能になる
 ここであっさり「a/10」を使っているが、スラッシュは除法を表す
-ほかにも、＋ーはもちろん、乗法は「＊」、余りの計算は「％」など様々な演算子が使える([参考](https://www.tohoho-web.com/python/operators.html))
+ほかにも、＋ーはもちろん、乗法は「＊」、余りの計算は「％」など様々な演算子が使える([参考ページはこちら](https://www.tohoho-web.com/python/operators.html))
 
 
