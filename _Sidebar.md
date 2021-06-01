@@ -8,4 +8,4 @@
 - [Fusionチュートリアル　マグカップ偏](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/Fusion%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%80%80%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97%E5%81%8F)
 - [Fusionチュートリアル　解析編](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/Fusion%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%80%80%E8%A7%A3%E6%9E%90%E7%B7%A8)
 # Day3
-
+- [pythonチュートリアル　基本からfizzbuzzまで](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/python%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%80%80%E5%9F%BA%E6%9C%AC%E3%81%8B%E3%82%89fizzbuzz%E3%81%BE%E3%81%A7)
