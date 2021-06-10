@@ -9,11 +9,11 @@
 - これはすべて旧メンバーがやってみせる
 ## コード
 ``` cpp
-void setup{
+void setup(){
   pinMode(LED_BUILTIN, OUTPUT);
 }
 
-void loop{
+void loop(){
   digitalWrite(LED_BUILTIN, HIGH);
   delay(2000);
   digitalWrite(LED_BUILTIN, LOW);
@@ -21,10 +21,10 @@ void loop{
 }
 ```
 ## コードの簡単な解説
-### void setup{}
+### void setup(){}
 - 一度だけ実行される関数
 - ピンの定義とかする
-## void loop{}
+## void loop(){}
 - 何度も繰り返し実行される
 
 # 2. ブレッドボード上のLEDを光らせてみよう
@@ -39,11 +39,11 @@ void loop{
 ## コード1
 - LED＿BUILTINをピン番号に変えればよい
 ``` cpp
-void setup{
+void setup(){
   pinMode(3, OUTPUT);
 }
 
-void loop{
+void loop(){
   digitalWrite(3, HIGH);
   delay(2000);
   digitalWrite(3, LOW);
@@ -60,11 +60,11 @@ void loop{
 ``` cpp
 int LED = 3;
 
-void setup{
+void setup(){
   pinMode(LED, OUTPUT);
 }
 
-void loop{
+void loop(){
   digitalWrite(LED, HIGH);
   delay(2000);
   digitalWrite(LED, LOW);
@@ -128,11 +128,11 @@ void loop() {
 ``` cpp
 int LED = 3;
 
-void setup{
+void setup(){
   pinMode(LED, OUTPUT);
 }
 
-void loop{
+void loop(){
   analogWrite(LED, 255);
   delay(2000);
   analogWrite(LED, 50);
