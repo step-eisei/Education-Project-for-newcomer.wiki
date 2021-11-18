@@ -1,3 +1,8 @@
+### ラズパイの環境構築
+- raspberry piとPCでSSH接続(サーバとサーバとを通信するための暗号化方式の一つ)するために，通信用のアプリであるTeraTermとそれをサポートするiTunesを入れる必要がある
+- ラズパイにwifi接続をする必要がある
+- 書き込むには，直接書き込む方法とgithubからpullする方法がある
+
 ### 参考サイト
 - [Raspberry Pi ユーザのための SSH超入門 TeraTerm編](https://nw-electric.way-nifty.com/blog/2017/03/raspberry-pi-ss.html)  
 - [SSH接続で raspberry pi zero の設定を行う１（インターネットに接続する）](http://srlt.blog.jp/archives/10000356.html)  
