@@ -17,3 +17,4 @@
 - [VScode,Git,Githubの環境構築について](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/VScode,Git,Github%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [ラズベリーパイとのSSH接続](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/%E3%83%A9%E3%82%BA%E3%83%99%E3%83%AA%E3%83%BC%E3%83%91%E3%82%A4%E3%81%A8%E3%81%AESSH%E6%8E%A5%E7%B6%9A)
 - [raspiカメラの設定方法](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/raspi%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+- [raspberry pi zero VNC接続](https://github.com/step-eisei/Education-Project-for-newcomer/wiki/raspberry-pi-zero-VNC%E6%8E%A5%E7%B6%9A)
