@@ -8,7 +8,7 @@
     - 1. raspberrypizero にSDカードがささっていることを確認し，PCとraspberry pi zeroをUSBでつなぐ
     - 2. teratermを起動， デバイス名をraspberrypi.localとする
     - 3. OKを押したのち，デバイス名を 'pi', パスワードを'raspberry' (綴りミスらないように)
-    - 4. git raspi-config で設定画面へ
+    - 4. sudo raspi-config で設定画面へ
     - 5. interface~　を選択し，cameraへ進む
     - 6. enableにしたいか聞かれるので，許可し，最初の画面にもどったらfinishで離脱
     - 7. 一応，sudo apt-get update と　sudo apt-get upgrade をしておく
