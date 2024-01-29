@@ -76,7 +76,7 @@ elifを使えば段階的な場合分けが可能になる
 
 ## for文の使い方
 ```py
-for i in range (10);
+for i in range (10):
    print(i)
 ```
 急に0から9までの数字が表示されたら正解
